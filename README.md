@@ -14,5 +14,9 @@ Thanks to [Viciexperts](https://viciexperts.com/)
 ## Contributions
 Contributions are welcome. Please make a pull request.
 
+## Support this project
+
+If this project helps you, you can **[sponsor it on GitHub](https://github.com/sponsors/masterfermin02)**. Need help with VICIdial or Asterisk? See my **[integration and support services](https://fperdomo.dev/vicidial)**.
+
 ## License
 This code is available under the [MIT license](http://opensource.org/licenses/MIT).
